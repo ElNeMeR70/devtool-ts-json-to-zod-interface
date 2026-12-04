@@ -1,0 +1,24 @@
+{
+  "name": "@elnemer/devtool-ts-json-to-zod-interface",
+  "version": "1.0.0",
+  "description": "JSON to TypeScript Interface & Zod Schema CLI",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "devtool-ts-json-to-zod-interface": "./index.mjs"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs",
+    "start": "node index.mjs"
+  },
+  "keywords": [
+    "developer-tools",
+    "cli",
+    "nodejs",
+    "typescript",
+    "devtools",
+    "devtool-ts-json-to-zod-interface"
+  ],
+  "author": "Eng. Mahmoud Bek ElNemer <tt21913@gmail.com>",
+  "license": "MIT"
+}
